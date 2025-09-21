@@ -1,0 +1,107 @@
+[
+  {
+    "title": "Software Developer",
+    "keywords": ["coding", "programming", "software", "javascript", "python", "c++", "java"],
+    "description": "Builds apps, websites, and systems using programming languages.",
+    "nextSteps": ["Learn full-stack development", "Build personal projects", "Contribute to open-source"],
+    "popularity": 5
+  },
+  {
+    "title": "Data Scientist",
+    "keywords": ["data", "statistics", "machine learning", "python", "sql", "r", "deep learning"],
+    "description": "Analyzes and interprets complex data to solve business problems.",
+    "nextSteps": ["Master Python & SQL", "Learn ML frameworks", "Do Kaggle competitions"],
+    "popularity": 5
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "keywords": ["ai", "machine learning", "tensorflow", "pytorch", "deep learning"],
+    "description": "Designs and deploys machine learning models for real-world applications.",
+    "nextSteps": ["Learn PyTorch/TensorFlow", "Work on ML deployment", "Study MLOps practices"],
+    "popularity": 4
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "keywords": ["security", "hacking", "networks", "cybersecurity", "pentesting"],
+    "description": "Protects computer systems and networks from cyber threats.",
+    "nextSteps": ["Learn ethical hacking", "Get CompTIA Security+ certification", "Practice with TryHackMe"],
+    "popularity": 5
+  },
+  {
+    "title": "Cloud Engineer",
+    "keywords": ["aws", "azure", "cloud computing", "gcp", "docker", "kubernetes"],
+    "description": "Manages cloud services and infrastructure for businesses.",
+    "nextSteps": ["Get AWS/Azure certification", "Learn Docker & Kubernetes", "Deploy cloud projects"],
+    "popularity": 4
+  },
+  {
+    "title": "DevOps Engineer",
+    "keywords": ["ci/cd", "automation", "docker", "kubernetes", "linux", "cloud"],
+    "description": "Automates software deployment and manages cloud infrastructure.",
+    "nextSteps": ["Learn Linux scripting", "Master CI/CD tools", "Deploy apps with Docker & K8s"],
+    "popularity": 4
+  },
+  {
+    "title": "UI/UX Designer",
+    "keywords": ["design", "figma", "ui", "ux", "wireframes", "prototyping"],
+    "description": "Designs user-friendly interfaces and improves digital experiences.",
+    "nextSteps": ["Learn Figma/Adobe XD", "Build design portfolio", "Study human-computer interaction"],
+    "popularity": 3
+  },
+  {
+    "title": "Mobile App Developer",
+    "keywords": ["android", "ios", "flutter", "react native", "mobile development"],
+    "description": "Builds apps for Android and iOS devices.",
+    "nextSteps": ["Learn Flutter or React Native", "Develop mobile apps", "Publish apps on Play Store/App Store"],
+    "popularity": 4
+  },
+  {
+    "title": "Game Developer",
+    "keywords": ["unity", "unreal", "c#", "c++", "game design"],
+    "description": "Creates interactive video games and immersive experiences.",
+    "nextSteps": ["Learn Unity or Unreal Engine", "Build simple games", "Join game jams"],
+    "popularity": 3
+  },
+  {
+    "title": "Business Analyst",
+    "keywords": ["excel", "business", "sql", "analytics", "requirements"],
+    "description": "Bridges the gap between business needs and technical solutions.",
+    "nextSteps": ["Learn business process modeling", "Get CBAP certification", "Work on case studies"],
+    "popularity": 4
+  },
+  {
+    "title": "Digital Marketer",
+    "keywords": ["seo", "social media", "marketing", "ads", "content"],
+    "description": "Promotes brands through digital channels like SEO, ads, and social media.",
+    "nextSteps": ["Learn SEO/SEM", "Run ad campaigns", "Study Google Analytics"],
+    "popularity": 3
+  },
+  {
+    "title": "Blockchain Developer",
+    "keywords": ["blockchain", "ethereum", "solidity", "crypto", "web3"],
+    "description": "Develops decentralized apps and smart contracts on blockchain platforms.",
+    "nextSteps": ["Learn Solidity", "Experiment with Ethereum", "Build Web3 apps"],
+    "popularity": 3
+  },
+  {
+    "title": "AI Researcher",
+    "keywords": ["artificial intelligence", "deep learning", "research", "nlp", "cv"],
+    "description": "Works on advanced AI research and new algorithms.",
+    "nextSteps": ["Study AI papers", "Pursue higher education", "Contribute to open research"],
+    "popularity": 2
+  },
+  {
+    "title": "Electrical Engineer",
+    "keywords": ["circuits", "electronics", "embedded systems", "vlsi", "pcb"],
+    "description": "Designs and develops electrical systems and devices.",
+    "nextSteps": ["Work on Arduino projects", "Learn VLSI basics", "Design PCBs"],
+    "popularity": 4
+  },
+  {
+    "title": "Mechanical Engineer",
+    "keywords": ["cad", "solidworks", "thermodynamics", "manufacturing", "mechanical"],
+    "description": "Designs and builds machines and mechanical systems.",
+    "nextSteps": ["Learn CAD tools", "Work on mechanical projects", "Intern in manufacturing industry"],
+    "popularity": 4
+  }
+]

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Career Advisor</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logo.png" alt="Logo">
+    <h1>AI Career & Skills Advisor</h1>
+  </header>
+
+  <main>
+    <h2>Discover Your Career Path</h2>
+    <p>Enter your skills or interests and get personalized career recommendations.</p>
+
+    <input id="skillsInput" type="text" placeholder="E.g., python, design, cloud">
+    <button onclick="findCareers()">Find Careers</button>
+
+    <input id="interestInput" type="text" placeholder="Interested in a specific career? (e.g., Data Scientist)">
+    <button onclick="exploreCareer()">Explore Career</button>
+
+    <section id="results"></section>
+  </main>
+
+  <script>
+    let careers = [];
+
+    // Load careers.json from backend
+    fetch("/api/careers")
+      .then(res => res.json())
+      .then(data => { careers = data; })
+      .catch(err => console.error("Error loading careers.json:", err));
+
+    // Match skills to careers
+    function findCareers() {
+      const input = document.getElementById("skillsInput").value.toLowerCase();
+      const inputSkills = input.split(",").map(s => s.trim());
+
+      const matches = careers.filter(career =>
+        inputSkills.some(skill => career.keywords.includes(skill))
+      );
+
+      displayResults(matches.length ? matches : careers.slice(0, 3));
+    }
+
+    // Explore specific career
+    function exploreCareer() {
+      const interest = document.getElementById("interestInput").value.toLowerCase();
+      const career = careers.find(c => c.title.toLowerCase() === interest);
+
+      if (career) {
+        displayResults([career]);
+      } else {
+        document.getElementById("results").innerHTML =
+          "<p>No exact match found. Try another career.</p>";
+      }
+    }
+
+    // Display results
+    function displayResults(list) {
+      const container = document.getElementById("results");
+      container.innerHTML = "";
+
+      list.forEach(career => {
+        const card = document.createElement("div");
+        card.className = "career-card";
+        card.innerHTML = `
+          <h3>${career.title}</h3>
+          <p>${career.description}</p>
+          <strong>Next Steps:</strong>
+          <ul>${career.nextSteps.map(step => `<li>${step}</li>`).join("")}</ul>
+          <p>🔥 Popularity: ${"⭐".repeat(career.popularity)}</p>
+        `;
+        container.appendChild(card);
+      });
+    }
+  </script>
+</body>
+</html>
